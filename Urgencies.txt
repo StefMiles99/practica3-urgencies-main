@@ -1,0 +1,10 @@
+Ginecologia;101;Maria Puig;30;false;false;true
+Traumatologia;102;Marc Ferrer;66;true;Brac esquerre
+Cardiologia;103;Joan Vila;50;false;22
+Altres;104;Laura Soler;24;true;Febre alta i marejos des d'ahir
+Ginecologia;105;Anna Roig;28;false;true;false
+Cardiologia;106;Pere Marti;72;true;45
+Traumatologia;107;Clara Font;19;false;Turmell dret
+Altres;108;Jordi Roca;81;false;Reaccio cutania lleu
+Ginecologia;109;Sofia Pons;35;true;true;true
+Cardiologia;110;Elena Bosch;61;false;10
